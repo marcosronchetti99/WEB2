@@ -1,5 +1,10 @@
 # 🏆 Parcial de Programación Web II – Gestión de Deportistas
 
+- Marcos Ronchetti.
+- Gestión de deportistas.
+- https://68a4dab82a3deed2960be00e.mockapi.io/api/deporte.
+- Tecnología usada : AXIOS.
+
 Este proyecto es una **aplicación web front-end** construida con **HTML, CSS, JavaScript y Axios** que permite realizar un CRUD (Crear, Leer, Actualizar y Eliminar) sobre una lista de deportistas utilizando un endpoint de **MockAPI**.  
 
 ---
