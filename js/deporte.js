@@ -98,6 +98,5 @@ function eliminarDeportista(id) {
   }
 }
 
-
 obtenerDeportistas();
 
