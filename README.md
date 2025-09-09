@@ -20,10 +20,10 @@ El objetivo es practicar el consumo de APIs REST con **Axios** y la manipulació
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/tuusuario/deportistas-app.git
+git clone https://github.com/marcosronchetti99/WEB2
 
 # Entrar en la carpeta del proyecto
-cd deportistas-app
+cd WEB2
 
 # Abrir el proyecto en tu editor
 code .
