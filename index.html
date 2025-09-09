@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Deportistas</title>
+  
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="js/deporte.js" defer></script>
+  
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+<body>
+  <div class="container">
+    <h1>🏆Registro de Deportistas</h1>
+
+    <form id="athleteForm">
+      <input type="hidden" id="athleteId">
+      <input type="text" id="name" placeholder="Nombre" required>
+      <input type="number" id="age" placeholder="Edad" required>
+      <input type="text" id="sport" placeholder="Deporte" required>
+      <input type="text" id="country" placeholder="Nacionalidad" required>
+      <input type="url" id="image" placeholder="URL de imagen">
+      <button type="submit">Guardar</button>
+    </form>
+
+    <h2>Lista de Deportistas</h2>
+    <div id="athleteList" class="grid"></div>
+  </div>
+
+</body>
+</html>
