@@ -37,7 +37,7 @@ code .
 
 Links:  
 - https://fifpro.org/media/5chb3dva/lionel-messi_imago1019567000h.jpg?rxy=0.32986930611281567,0.18704579979466449&rnd=133378758718600000  
--  
-- 
+-  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLK4lBs_XZ3dS-_ORZsXGpUNZn8KEYOLvB86PS6NlPFGEpEKzxWiG4fMTItxILWsvHgvs&usqp=CAU
+- https://upload.wikimedia.org/wikipedia/commons/3/33/Manu_Ginobili_Spurs-Magic011_%28cropped%29.jpg
 - 
 ```
